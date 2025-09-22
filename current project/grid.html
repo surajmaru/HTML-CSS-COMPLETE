@@ -1,0 +1,177 @@
+<html>
+
+<head>
+<title>grid practice</title>
+</head>
+<body style="padding-bottom:10000px;">
+
+<div class="maingrid1">
+
+<div style="background-color: aqua;">
+    hello
+</div>
+
+
+<div style="background-color: rgb(163, 163, 207);">
+hello
+</div>
+</div>
+
+<div class="maingrid2">
+
+    <div style="background-color: aqua;">
+        hello
+    </div>
+    
+    
+    <div style="background-color: rgb(163, 163, 207);">
+    hello
+    </div>
+    </div>
+
+
+
+    <div class="maingrid3">
+
+        <div style="background-color: aqua;" class="hello1">
+            hello
+        </div>
+        
+        
+        <div style="background-color: rgb(163, 163, 207);" class="hello1">
+        hello
+        </div>
+
+        <div style="background-color: rgb(68, 68, 109);" class="hello1">
+            hello
+            </div>
+
+            <div style="background-color: aqua;" class="hello1">
+                hello
+            </div>
+            
+            
+            <div style="background-color: rgb(163, 163, 207);" class="hello1">
+            hello
+            </div>
+    
+            <div style="background-color: rgb(68, 68, 109);" class="hello1">
+                hello
+                </div>
+                <div style="background-color: aqua;" class="hello1">
+                    hello
+                </div>
+                
+                
+                <div style="background-color: rgb(163, 163, 207);" class="hello1">
+                hello
+                </div>
+        
+                <div style="background-color: rgb(68, 68, 109);" class="hello1" > 
+                    hello
+                    </div>
+        
+    
+    
+        </div>
+
+
+
+
+        <div class="maingrid4">
+
+            <div style="background-color: aqua;" class="hello1">
+                hello
+            </div>
+            
+            
+            <div style="background-color: rgb(163, 163, 207);" class="hello1">
+            hello
+            </div>
+    
+            <div style="background-color: rgb(68, 68, 109);" class="hello1">
+                hello
+                </div>
+    
+                <div style="background-color: aqua;" class="hello1">
+                    hello
+                </div>
+                
+                
+                <div style="background-color: rgb(163, 163, 207);" class="hello1">
+                hello
+                </div>
+        
+                <div style="background-color: rgb(68, 68, 109);" class="hello1">
+                    hello
+                    </div>
+                    <div style="background-color: aqua;" class="hello1">
+                        hello
+                    </div>
+                    
+                    
+                    <div style="background-color: rgb(163, 163, 207);" class="hello1">
+                    hello
+                    </div>
+            
+                    <div style="background-color: rgb(68, 68, 109);" class="hello1" > 
+                        hello
+                        </div>
+            
+        
+        
+            </div>
+    
+    
+    
+
+
+
+</body>
+</html>
+
+<style>
+
+.maingrid1{
+display:grid;
+grid-template-columns: 100px 100px;
+}
+
+.maingrid2{
+
+    display:grid;
+grid-template-columns: 1fr 1fr;
+margin-top:20px;
+
+}
+
+.maingrid3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-top:100px;
+    height: 300px;
+    column-gap: 50px;
+    row-gap: 50px;
+    
+
+}
+.hello1{
+    text-align: center;
+    align-content: center;
+}
+
+.maingrid4{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin-top:100px;
+    height: 300px;
+    column-gap: 50px;
+    row-gap: 50px;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: black;
+}
+
+</style>

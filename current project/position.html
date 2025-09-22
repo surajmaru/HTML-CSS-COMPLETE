@@ -1,0 +1,82 @@
+<html>
+<head>
+<title>position css practice</title>
+</head>
+
+
+<body style="padding-bottom: 1000px; margin-top:190px; margin-left:110px;">
+<div class="topthing">top thing something</div>
+
+<div class="sidebar">sidebar <div class="absolute">X</div> </div>
+
+
+<div class="absolute2">absolute</div>
+
+<div style="background-color: blue; height:300px; width:500px;">div 1</div>
+<div style="background-color: pink; height:300px; width:500px; position: relative;">div 2 <div class="absolute3">5:00</div></div>
+</body>
+
+<style>
+
+.topthing{
+
+    background-color: black; color:white;
+    position: fixed;
+    top: 0;
+    left:0;
+    right:0;
+    height:100px;
+    padding-left: 20px;
+    z-index:1;
+}
+
+.sidebar{
+
+position: fixed;
+left:0px;
+bottom:0px;
+top:100px;
+background-color: green;
+color:white;
+width:100px;
+
+}
+
+
+.absolute{
+
+    position: absolute;
+    background-color: red;
+    color:white;
+    top:0px;
+    right:0px;
+
+}
+
+.absolute2{
+
+
+    position: absolute;
+    background-color: red;
+    color:white;
+    right:500px;
+    top:150px;
+
+}
+
+.absolute3{
+ 
+    position: absolute;
+    background-color: rgb(0, 0, 0);
+    color:white;
+    bottom:10px;
+    right:10px;
+
+}
+
+
+</style>
+
+
+
+</html>

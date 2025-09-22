@@ -1,0 +1,110 @@
+<html>
+<head>
+
+
+</head>
+<body>
+
+<p>hello dear people</p>
+
+<button class="btn">  Hello There! </button>
+
+</body>
+
+
+<style>
+
+
+    p{
+
+        position: relative;
+        width: max-content;
+        color: white;
+
+
+    }
+
+    p::after{
+
+        content: '';
+        position: absolute;
+        background: linear-gradient(to right, blue, red);
+        height: 3px;
+        width: 100%;
+        left: 0px;
+        bottom: 0px;
+        border-radius: 20px;
+
+        /*opacity: 0;*/
+        
+        transition: 1000ms;
+
+
+    }
+
+    p:hover::after{
+
+        /*
+        opacity: 1;
+        transition: 0.2s;
+        */
+
+        width: 0;
+    }
+
+
+    button{
+    position: relative;
+    padding: 5px 15px;
+    color: white;
+    border-style: solid;
+    border-color: white ;
+    border-width: 1px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: linear-gradient(to right, blue, red);
+    z-index: 0;
+
+    }
+
+
+    button::after{
+
+        content: '';
+        position: absolute;
+        background: linear-gradient(to right, red, blue);
+
+        width: 0;
+        height: 100%;
+        z-index: -1;
+        left:0px;
+        top: 0px;
+        transition: 150ms ease-in-out;
+        border-radius: 10px;
+
+
+    }
+
+
+
+    button:hover::after{
+
+        width: 100%;
+
+    }
+
+
+    button:hover{
+
+        color: black;
+    }
+
+    body{
+
+        background: black;
+    }
+
+
+
+</style>
+</html>

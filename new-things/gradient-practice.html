@@ -1,0 +1,95 @@
+<html>
+
+<head>
+
+<meta  name="viewport"  content="width=device-width, initial-scale=1.0" >
+<title>floating label</title>
+
+</head>
+<body>
+
+
+<div class="input-group" >
+
+<input type="text" required>
+<label for="" >Username</label>
+</div>
+
+<div class="input-group" >
+
+    <input type="password" required>
+    <label for="" >Password</label>
+    </div>
+    
+
+</body>
+
+
+
+<style>
+
+
+
+body{
+
+display: flex;
+min-height: 100hv;
+justify-content:center;
+align-items: center;
+flex-direction: column;
+background: #0d0d0d;
+padding-top: 300px;
+}
+
+.input-group{
+
+margin: 20px, 0;
+position: relative;
+margin-top: 20px;
+
+
+}
+
+.input-group label{
+
+
+    position: absolute;
+    top: 20px;
+    left: 15px;
+    font-size: 16px;
+    pointer-events:none ;
+    color: rgb(218, 233, 233);
+    padding: 0, 5px;
+    transition: 0.3s;
+
+}
+
+.input-group input{
+
+    width: 360px;
+    height: 60px;
+    color: #fff;
+    font-size: 16px;
+    padding: 0, 15px;
+    border: 1.2px solid rgb(228, 223, 223);
+    background: transparent;
+    outline:none;
+    border-radius: 5px;
+    padding-left: 10px;
+
+}
+
+.input-group input:focus~label,
+.input-group input:valid~label{
+
+top: -8px;
+background: #010031;
+font-size: 18px;
+
+}
+
+
+
+</style>
+
+</html>
